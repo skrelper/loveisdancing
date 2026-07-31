@@ -1,0 +1,96 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Blog from '../../../layouts/blog.astro';
+import '../../../assets/files/journal.css';
+
+export const frontmatter = {
+  title: "Things are happening and always working out",
+  date: "260722",
+};
+---
+
+<Layout title={frontmatter.date + " " + frontmatter.title} url="https://Loveisdancing.com/files/blog/260722">
+
+    <Blog
+    
+    date={frontmatter.date}
+    title={frontmatter.title}
+    caption="Missing everything but excited for the new."
+    backgroundColor="var(--pollen)"
+    textColor="white"
+    invertLogo={true}
+
+    >
+    
+<!--     <div slot="image" class="blogimg"></div> -->
+<!--     <img src="/content/images/dead-pixels/snarl.jpg" slot="image" class="blogimg"> -->
+
+    <div slot="image" class="carousel">
+        <div class="track">
+            <div class="group">
+                <div class="card"><img src="/content/images/blog/260722/things1.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things2.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things3.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things4.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things5.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things6.jpg"></div>
+            </div>
+            <div aria-hidden class="group">
+                <div class="card"><img src="/content/images/blog/260722/things1.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things2.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things3.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things4.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things5.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260722/things6.jpg"></div>
+            </div>
+        </div>
+    </div>
+
+    <p slot="journal">
+        Yeah this color combo makes it hard to read. I can't tell if I'm keeping it because I actually like it, or if it's because I don't want anyone to read this.
+    </p>
+
+    <p slot="journal">
+        I feel like I haven't taken a break in a while. At some point I just became so busy. So many things are happening! Not a bad thing though, it's just weird. I haven't made new music in pretty much almost a year which is wild. It's the thing I wanna do forever and I don't have an urge to even try to make something new. I think I might try and learn how to DJ for fun. I feel like I could grow a community in Columbus if I really tried.
+    </p>
+
+    <p slot="journal">
+        I stopped wearing my Apple Watch because it was ugly and also it was like an addiction when it would buzz. Sometimes I still feel my wrist buzzing when I'm not wearing it. Like a sixth sense sort of thing.
+    </p>
+
+    <p slot="journal">
+        Oh yeah I got to test out <a href="/iam">iam...</a> with some local bands (A Way of Flying and RIOT!) and it was really cool to see how it reacted to live singing. I had made a version of the machine that reacted to drums and other instruments as well, but we only had a couple mics and it was in a classroom at Otterbein so the acoustics kind of sucked. Shoutout Emily for setting the whole thing up, I hella appreciate it. And even inviting me to hang with you guys after... it was so much fun. That night will probably live in my head forever.
+    </p>
+
+    <p slot="journal">
+        Another thing that's happening is that my best friend for literally my whole life is moving away to Philly for med school. He is the funniest person I know. I'm in a state where I can't articulate my feelings. But I am really sad. And happy, though. I'm so fucking excited for him. New chapters are always bittersweet. It's one of those connections that I know will transcend time and distance.
+    </p>
+
+    <p slot="journal">
+        #ACHINATORS4LIFE
+    </p>
+
+    <p slot="journal">
+        I can't believe I'm graduating at the end of the year. What the fuck am I going to do. I don't know. It's a little worrysome. I think me wanting to learn how to DJ is a last resort of some sort. I know it will work out though. I think I'm going to start applying to jobs in September.
+    </p>
+
+    <p slot="journal">
+        Speaking of... I have so many concerts coming up. Jane Remover, Ninajirachi, Charli xcx, and Underscores all in September. And it's my birthday month. And the start of school, and I'm going to Philly and New York for the first time. It's a month for the history books.
+    </p>
+
+    <p slot="journal">
+        HeartBeat is coming out soon. July 29th that's fucking wild. It's a good first step. I want to do more. Make an entire world. Make music that speaks. That matters to a person other than me. I will do that. Maybe I'll try right now.
+    </p>
+
+    <audio slot="audio" autoplay loop id="bgaudio">
+    <source src="/content/audio/fx/lid_bon.ogg" type="audio/mpeg">
+    </audio>
+
+    </Blog>
+
+    <script>
+    var audio = document.getElementById("bgaudio") as HTMLAudioElement;
+    audio.volume = 0.2;
+    </script>
+
+</Layout>

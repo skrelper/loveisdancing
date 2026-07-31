@@ -274,7 +274,7 @@ span:hover {
         padding: 10px 20px;
         border: none;
         background: white;
-        color: var(--beat);
+        color: black;
         cursor: pointer;
     }
 }
