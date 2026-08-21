@@ -1,0 +1,108 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import Blog from '../../../layouts/blog.astro';
+import '../../../assets/files/journal.css';
+
+export const frontmatter = {
+  title: "Imagifashion #styledbymance",
+  date: "260731",
+};
+---
+
+<Layout title={frontmatter.date + " " + frontmatter.title} url="https://Loveisdancing.com/files/blog/260731">
+
+    <Blog
+    
+    date={frontmatter.date}
+    title={frontmatter.title}
+    caption="Photos by Mance Ranne."
+    backgroundColor="white"
+    textColor="black"
+    invertLogo={false}
+
+    >
+    
+<!--     <div slot="image" class="blogimg"></div> -->
+<!--     <img src="/content/images/dead-pixels/snarl.jpg" slot="image" class="blogimg"> -->
+
+    <div slot="image" class="carousel">
+        <div class="track">
+            <div class="group">
+                <div class="card"><img src="/content/images/blog/260731/mance1.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance2.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance3.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance4.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance5.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance6.jpg"></div>
+            </div>
+            <div aria-hidden class="group">
+                <div class="card"><img src="/content/images/blog/260731/mance1.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance2.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance3.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance4.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance5.jpg"></div>
+                <div class="card"><img src="/content/images/blog/260731/mance6.jpg"></div>
+            </div>
+        </div>
+    </div>
+
+    <h4 slot="journal">
+        1 - 1996 Maison Margiela top, [my jeans], Bless N°16 Eram shoes
+    </h4>
+
+    <p slot="journal">
+        Liiiikeeeeeeee. This one listens to 2hollis. If my hair was longer it would've really sold it. I don't have much to say tbh I feel like it speaks for itself. Ok wait this is Future Max coming in and saying something because I just took a break to go through Instagram Stories but this one would sooo smoke a cigarette and post an ominous Instagram Story about it.
+    </p>
+
+    <h4 slot="journal">
+        2 - 90s Gomme Homme cardigan, [my jeans], Mance's vintage goat fur wooden clogs
+    </h4>
+
+    <p slot="journal">
+        Indie boy fashion school student vibes. These shoes changed my life. I need them. They weren't very comfortable but beauty is pain anyway. It feels British. The color is luxurious. This one would listen to some shit that nobody has ever heard before. Or like it would listen to Porter Robinson. Actually yeah sooo that vibe. This one feels most like my personal style right now. So maybe it'd actually listen to some Kim Petras and Harry Teardrop and Bon Iver and "Dance With Me" by Grace Ives. And maybe it'd make some music itself and release it and call it <a href="/heartbeat">HeartBeat</a>.
+    </p>
+
+    <h4 slot="journal">
+        3 - Agnès B. shirt, Cabane De Zucca cardigan, Mance's 50s french worker trousers, Mance's vintage goat fur wooden clogs
+    </h4>
+
+    <p slot="journal">
+        This one's my favorite because it felt like the biggest risk (as if there were any stakes) and like it didn't really work but it that's what made it. Lowkey should've picked a better picture so you could see the soft green and white striped shirt that was under the hot pink cardigan, but just imagine you know what it looks like. Kept saying it was like early 2000s-ish Kanye West vibes and I looked it up after and I saw it. So this one would definitely listen to some 808s and Heartbreak or Graduation for sure. Maybe it'd even fuck around on Fruity Loops and make some beats itself. I would say it's straight vibes but saying that when it's a picture of myself is just unbelievable.
+    </p>
+
+    <h4 slot="journal">
+        4 - Saint James Breton shirt, Dirk Bikkembergs shorts
+    </h4>
+
+    <p slot="journal">
+        Lowkey didn't like this one but was convinced and ended up loving it. I just never wear shorts that are shorter than my calves so it was unexpected and I needed to warm up to it. This one sooo listens to Faye Wong. I don't know what about it made me think of Faye Wong instantly but I just get that vibe. Maybe I've seen a picture of Faye Wong in a similar pose or something. The picture also is British vibes to me. I could see it genuinely enjoying M to the B.
+    </p>
+
+    <h4 slot="journal">
+        5 - Wim Neels top, [my jeans], Puma Milenio Tech sneakers
+    </h4>
+
+    <p slot="journal">
+        This one is less about the outfit and more about the light on my face and my hand on the wall. I kind of see it as my hand is taking the power in the air from the outlet on the wall and transferring it into my body and using my brain to open a portal on the other wall. An electric superhero vibe. Would make you think that it listens to Ninajirachi and stuff, and actually it does. I was gonna say it listens to like Bruno Mars or something but it would sooo listen to Ninajirachi.
+    </p>
+
+    <h4 slot="journal">
+        6 - Some of my stuff and some of my Mance's
+    </h4>
+
+    <p slot="journal">
+        Was very fun thank you Mance. I recently bought a long shirt because I ended up liking how 4 looked so we'll see if I'm able to recreate the magic. Also thank you for providing the list of what I was wearing because I had no idea!
+    </p>
+
+    <audio slot="audio" autoplay loop id="bgaudio">
+    <source src="/content/audio/fx/dance_chords.ogg" type="audio/mpeg">
+    </audio>
+
+    </Blog>
+
+    <script>
+    var audio = document.getElementById("bgaudio") as HTMLAudioElement;
+    audio.volume = 0.2;
+    </script>
+
+</Layout>

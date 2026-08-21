@@ -38,6 +38,14 @@ p {
     line-height: .97;
 }
 
+a {
+    text-decoration: underline;
+}
+
+a:hover {
+    color: var(--beat);
+}
+
 .carousel::-webkit-scrollbar {
     display: none;
 }
