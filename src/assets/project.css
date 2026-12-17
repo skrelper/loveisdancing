@@ -70,6 +70,16 @@ header {
     line-height: 1;
 }
 
+@media (max-width: 600px) {
+    #title {
+        display: none;
+    }
+
+    .moreinfo {
+        gap: 0em !important;
+    }
+}
+
 nav {
     display: flex;
     width: 80vw;
@@ -125,13 +135,14 @@ h1:not(#title) {
     display: flex;
     list-style: none;
     padding: 0;
-    gap: 20px;
+    gap: 15px;
     font-family: Pixelify Sans;
     font-size: 0.8rem;
     opacity: 0.5;
     text-align: center;
     line-height: 1;
     margin-bottom: 30px;
+    max-width: 70vw;
 }
 
 .subheader {

@@ -45,6 +45,11 @@ header {
     gap: 0.2rem;
 }
 
+.moreinfo a {
+    text-decoration: none;
+    color: black !important;
+}
+
 .aboutcta {
     display: flex;
     justify-content: center;
@@ -53,6 +58,22 @@ header {
     width: 100%;
     background-color: black;
     margin-bottom: 30px;
+}
+
+#warning {
+    margin-bottom: 0px !important;
+    background-image: url('content/images/portfolio/SEO_image.jpg') !important;
+    min-height: 10vh !important;
+}
+
+#warning p {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#portfoliolink {
+    color: white;
+    text-decoration: underline;
 }
 
 .aboutcta p {
@@ -107,6 +128,29 @@ header {
     font-family: Doto;
     font-size: 1rem;
     line-height: 1;
+    color: black !important;
+}
+
+@media (max-width: 600px) {
+    #title {
+        display: none;
+    }
+
+    .aboutcta {
+        min-height: 30vh;
+    }
+
+    .aboutcta p {
+        font-size: 0.9rem;
+    }
+
+    #warning {
+        min-height: 15vh !important;
+    }
+
+    .moreinfo {
+        gap: 0em !important;
+    }
 }
 
 nav {
