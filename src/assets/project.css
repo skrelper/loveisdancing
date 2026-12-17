@@ -1,0 +1,235 @@
+html, body {
+    height: 100%;
+    cursor: url("/content/svg/mb_logo_white.svg"), auto;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter Tight', sans-serif;
+    background-color: black;
+    color: white;
+/*     border: black solid 2px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    width: 100vw;
+    flex-direction: row;
+    justify-content: center;
+    background-color: black;
+    padding-top: 1.5rem;
+    padding-bottom: 1.25rem;
+    font-family: Doto;
+    font-weight: 800;
+    font-size: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.top-header {
+    display: flex;
+    width: 80vw;
+    flex-direction: row;
+    justify-content: flex-start;
+    background-color: black;
+}
+
+.moreinfo {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.logotitle a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    width: auto;
+}
+
+.logotitle a > img {
+    height: 1.5rem;
+    width: auto;
+    filter: invert(1);
+}
+
+#title {
+    font-family: Doto;
+    font-size: 1rem;
+    color: white !important;
+    width: auto;
+    text-align: left;
+    margin: 0;
+    line-height: 1;
+}
+
+nav {
+    display: flex;
+    width: 80vw;
+    height: 70px;
+    flex-direction: row;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    padding: 1rem;
+    text-decoration: none;
+    color: white;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.header-image {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 70vw;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+h1:not(#title) {
+    font-family: Pixelify Sans;
+    font-size: 2rem;
+    color: white;
+    width: 70vw;
+    text-align: center;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.intro-description {
+    width: 70vw;
+    text-align: center;
+    font-family: Doto;
+    font-size: 1.1rem;
+    font-weight: 800;
+    line-height: 1.25;
+    opacity: 0.9;
+    letter-spacing: -0.03em;
+    margin-bottom: 20px;
+}
+
+.skills {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+    font-family: Pixelify Sans;
+    font-size: 0.8rem;
+    opacity: 0.5;
+    text-align: center;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+.subheader {
+    font-family: Pixelify Sans;
+    font-size: 1.2rem;
+    color: white;
+    width: 70vw;
+    opacity: 0.85;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-decoration: underline;
+}
+
+h4 {
+    font-family: Doto, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 1000;
+    line-height: 1.3;
+    width: 70vw;
+    margin-bottom: 20px;
+    opacity: 0.95;
+}
+
+.bodycopy {
+    font-family: Doto, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    line-height: 1.3;
+    width: 70vw;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}
+
+.bodyimage {
+    width: 60vw;
+    height: auto;
+    object-fit: cover;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    aspect-ratio: 16 / 9;
+}
+
+.imagecaption {
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+    font-family: Pixelify Sans;
+    font-size: 0.8rem;
+    opacity: 0.5;
+    text-align: center;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    width: 90vw;
+    padding: 0 20vw;
+}
+
+.sidebyside {
+    width: 70%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.sidebyside img {
+    width: 50%;
+    height: auto;
+}
+
+.sideimage {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+}
+
+.weblink {
+    color: var(--beat);
+}
+
+.weblink:hover {
+    text-decoration: underline;
+}
+
+.blankspace {
+    min-height: 80px;
+    width: 90vw;
+}
+
+.numbered {
+    font-family: Doto, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
+    line-height: 1.3;
+    width: 70vw;
+    margin-bottom: 20px;
+    opacity: 0.85;
+}

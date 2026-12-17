@@ -1,0 +1,87 @@
+---
+import ProjectLayout from '../../layouts/project.astro';
+
+---
+<ProjectLayout title="CCAD" url="https://loveisdancing.com/portfolio/ccad" description="A summary of what I achieved as CCAD's first User Experience and Content Strategy Assistant.">
+
+<slot>
+
+    <img src="/content/images/portfolio/ccad/ccadcover2.jpg" class="header-image">
+
+    <h1>User Experience and Content Strategy Assistant</h1>
+
+    <p class="intro-description">
+        An overview of my role at CCAD and the projects I worked on as the first person in my position.
+    </p>
+
+    <ul class="skills">
+        <li>UX Research</li>
+        <li>Content Strategy</li>
+        <li>Info Architecture</li>
+    </ul>
+
+    <h3 class="subheader">
+        The Role
+    </h3>
+
+    <p class="bodycopy">
+        Going into my second semester at CCAD (Columbus College of Art & Design), I was recommended for a new role opening up in Columbus College of Art & Design's agency. As a Website Content Assistant, I would be responsible for helping maintain the content management system (CMS) and ensuring accuracy across the website. This was what the role initially entailed, but as I quickly learned, there were a lot more projects and responsibilities that came along with it (not a bad thing).
+    </p>
+
+    <p class="bodycopy">
+        Because I was the first person to be in this role, I got to define the processes for responsibilities like uploading entries to the CMS, handling the screens around campus, cross-departmental communication, and—probably the most important one—auditing and analyzing how people interact with the website. The latter is important because it directly affected what changes were to be made and <em>why</em> they were to be made.
+    </p>
+
+    <h3 class="subheader">
+        The Tools
+    </h3>
+
+    <p class="bodycopy">
+        One of the best learning experiences regarding this position was how many new tools I became familiar with and could add to my skillset. I used Microsoft Clarity for analyzing user interaction through heatmaps and recordings, Google Analytics for tracking metrics like traffic, engagement, and conversions, and Craft CMS for managing website content. Because the job was more marketing-focused that I had though, I also learned how to design and implement email templates in software like Mailchimp for multiple departments across CCAD to utilize.
+    </p>
+
+    <img src="/content/images/portfolio/ccad/ccadheatmap.jpg" class="bodyimage">
+    <p class="imagecaption">
+        An example of a heatmap from Microsoft Clarity, showing how users interact with the CCAD website.
+    </p>
+
+    <h3 class="subheader">
+        The Projects
+    </h3>
+
+    <p class="bodycopy">
+        Because I didn't necessarily design graphics for this role (other than a few email templates and simple signage), I'll be talking about some of my biggest initiatives and projects that I spearheaded. All of these were driven by user research and noticing a pattern that made an experience frustrating or confusing for users. So, in a sense, the things I were designing were user journeys. And they weren't only user journeys for prospective students, but CCAD also provided resources for parents, events for donors and governmment officials, and Youth & Community Learning programs for hobbyists and people who wanted to learn art.
+    </p>
+
+    <h4><strong>Project 1: Redesigning the Three Column List Component</strong></h4>
+
+    <p class="bodycopy">
+        The first project I want to talk about is one that took my entire time of working there to implement: a redesigned and improved Three Column List component. This component in the backend of the CMS was simple—you would give it a title, a small description, and then you could list an endless amount of items. However, after my first few weeks of learning Microsoft Clarity, I noticed multiple problems with this component, especially as it pertained to being on the Undergraduate Programs page and listing the minors that CCAD offered.
+    </p>
+
+        <ol class="numbered">
+            <li>1. The component was annoyingly large on mobile devices</li>
+            <li>2. The component was incapable of providing enough information</li>
+            <li>3. The component lacked important interactivity</li>
+        </ol>
+
+    <p class="bodycopy">
+        It was already an ambitious problem to propose because I had just met the team and didn't even know the tools myself, but I knew that it was a big problem that potentially affected many prospective students from finding that tiny bit of information that could move them down the enrollment funnel.
+    </p>
+
+    <img src="/content/images/portfolio/ccad/ccadminors.jpg" class="bodyimage">
+    <p class="imagecaption">
+        A heatmap in Microsoft Clarity showing hundreds of users clicking on the un-interactable minors list.
+    </p>
+
+    <p class="bodycopy">
+        My main goal with redesigning this component as a whole instead of just making a page for minors (although I've spearheaded that initiative too) was to create a component that was versatile and would make user journeys across the entire website smoother and more intuitive. If users are trying to tap on the minors for more information, the component should have a hyperlink feature at the very least, and a custom pop-up feature at the most. If the list is too long on mobile displays, the component should have a responsive feature that limits the list to a smaller number of items alongside a "Show More" button.
+    </p>
+
+    <p class="bodycopy">
+        This component update was in the talks for a few months, and then it finally began picking up steam once our contract with a design agency who handles the backend of our CMS was finalized. In order to maximize the effectiveness and intuitiveness of the component for both the frontend users and backend content managers, I mocked up the redesigned component to ensure that my idea would get implemented correctly.
+    </p>
+
+</slot>
+
+</ProjectLayout>

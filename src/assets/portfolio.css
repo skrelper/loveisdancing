@@ -1,0 +1,189 @@
+html, body {
+    height: 100%;
+    cursor: url("/content/svg/mb_logo_stroke.svg"), auto;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter Tight', sans-serif;
+    background-color: white;
+/*     border: black solid 2px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    width: 100vw;
+    flex-direction: row;
+    justify-content: center;
+    background-color: white;
+    padding-top: 1.5rem;
+    padding-bottom: 1.25rem;
+    font-family: Doto;
+    font-weight: 800;
+    font-size: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.top-header {
+    display: flex;
+    width: 80vw;
+    flex-direction: row;
+    justify-content: flex-start;
+    background-color: white;
+}
+
+.moreinfo {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.aboutcta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 30vh;
+    width: 100%;
+    background-color: black;
+    margin-bottom: 30px;
+}
+
+.aboutcta p {
+    text-align: center;
+    max-width: 75vw;
+    margin: 0 auto;
+    line-height: 1.1;
+    font-family: Doto, sans-serif;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.aboutcta button {
+    display: block;
+    margin: 1rem auto 0;
+    padding: 0.5rem 1rem;
+    font-family: Doto, sans-serif;
+    font-weight: 800;
+    font-size: 1rem;
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.aboutcta button a {
+    color: white;
+    text-decoration: none;
+}
+
+.aboutcta button:hover {
+    background-color: white;
+    color: black;
+}
+
+.logotitle a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    width: auto;
+}
+
+.logotitle a > img {
+    height: 1.5rem;
+    width: auto;
+}
+
+#title {
+    font-family: Doto;
+    font-size: 1rem;
+    line-height: 1;
+}
+
+nav {
+    display: flex;
+    width: 80vw;
+    height: 70px;
+    flex-direction: row;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    padding: 1rem;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.projects-group {
+    display: grid;
+    width: 90%;
+    height: auto;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 0.5em;
+    padding-bottom: 30px;
+
+    justify-items: stretch;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.projects-group img {
+    width: auto;
+    height: 100%;
+    object-fit: cover;
+}
+
+#beef img {
+    object-position: right !important;
+}
+
+.project-tile {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.top-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: saturate(0);
+}
+
+.overlay-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    filter: saturate(0);
+}
+
+.overlay-image:hover {
+    opacity: 1;
+    filter: saturate(1);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}

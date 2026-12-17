@@ -1,0 +1,73 @@
+---
+import '../styles/global.css';
+import '../assets/project.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  image?: string;
+  url: string;
+}
+
+const { title, description, image, url } = Astro.props; //
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <link rel="icon" type="image/svg+xml" href="https://loveisdancing.com/content/images/portfolio/SEO_image.jpg" />
+    <title>Max Bass Portfolio - {title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Jacquard+12+Charted&family=Jersey+10&family=Micro+5+Charted&family=Pixelify+Sans:wght@400..700&family=Rubik+Broken+Fax&family=Silkscreen:wght@400;700&family=Syne+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="/content/svg/mb_logo_white.svg">
+    <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wv5ok28jme");
+</script>
+    <meta name="description" content={description ?? "Explore Max Bass' portfolio."} />
+    <meta property="og:image" content={image ?? "https://loveisdancing.com/content/images/everything.png"} />
+    <meta property="og:url" content={url}>
+
+    <slot name="head" />
+
+  </head>
+  <body>
+
+    <header>
+
+        <div class="top-header">
+
+            <div class="header-logo">
+                <nav>
+                    <div class="logotitle">
+                        <a href="/portfolio">
+                        <img src="/content/svg/mb_logo_black.svg" id="logo">
+                        <h1 id="title">Max Bass Portfolio</h1>
+                        </a>
+                    </div>
+                    <div class="moreinfo">
+                        <a href="/portfolio/about" target="_blank">About</a>
+                        <a href="/portfolio/contact" target="_blank">Contact</a>
+                    </div>
+                </nav>
+            </div>
+
+        </div>
+
+    </header>
+
+    <slot />
+    <div class="blankspace">
+    </div>
+    <script src="/scripts/fix-vh.js" is:inline></script>
+  </body>
+</html>
