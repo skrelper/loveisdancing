@@ -151,6 +151,10 @@ header {
     .moreinfo {
         gap: 0em !important;
     }
+
+    .projects-group {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
 }
 
 nav {
