@@ -62,7 +62,7 @@ header {
 
 #warning {
     margin-bottom: 0px !important;
-    background-image: url('content/images/portfolio/SEO_image.jpg') !important;
+    background-image: url('https://loveisdancing.com/content/images/portfolio/SEO_image.jpg') !important;
     min-height: 10vh !important;
 }
 
@@ -137,23 +137,27 @@ header {
     }
 
     .aboutcta {
-        min-height: 30vh;
+        min-height: 35vh;
     }
 
     .aboutcta p {
         font-size: 0.9rem;
+        min-width: 80vw;
     }
 
     #warning {
-        min-height: 15vh !important;
+        min-height: 18vh !important;
     }
 
     .moreinfo {
         gap: 0em !important;
     }
 
-    .projects-group {
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    .project-tile {
+        aspect-ratio: 1 / 1;
+        max-width: 400px;
+        align-self: center;
+        justify-self: center;
     }
 }
 
